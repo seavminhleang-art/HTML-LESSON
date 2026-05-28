@@ -1,0 +1,43 @@
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 50vw;
+    height: 500px;
+    margin: 0 auto;
+
+
+}
+*{
+    font-size: 25px;
+    text-align:center ;
+}
+thead{
+    background-color: green;
+    color: white;
+
+}
+tbody>tr td:first-child {
+    background-color: rgb(60, 255, 0);
+    
+}
+
+.first-row > td:nth-child(-n+5) {
+     opacity: 0.5;
+}
+tbody>tr>td{
+    border: 1px solid black;
+    border-radius: 30px;
+    background-color: rgb(255, 255, 255);
+    &:hover {
+        background-color: rgb(255, 255, 0);
+        color: black;
+        cursor: pointer;
+        transform: scale(0.5);
+
+    }
+    &::after{
+        content: icon('heart');
+    }
+}
+
+   

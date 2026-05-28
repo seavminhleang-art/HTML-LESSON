@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+    body {
+        background-color: lightblue;
+    }
+    .container {
+        width: 300px;
+        height: 200px;
+        background-color: white;
+        border: 2px solid black;
+        padding: 20px;
+        margin: 20px auto;
+        justify-content: center;
+        display: flex;
+    }
+    * div {
+        font-family: Arial, sans-serif;
+        color: rgb(68, 18, 18);
+    }
+    ul {
+        color: green;
+        background-color: lightgreen;
+    }
+    ul li {
+        color: red;
+    }
+    ul > p {
+        color: blue;
+    }
+    ul + h3 {
+        color: purple;
+        background-color: lightpink;
+    }
+    [id*="list"] {
+        color: orange;
+    }
+    [id^="1"] {
+        color: green;
+    }
+    [id$="banana-1"] {
+        color: rgb(150, 57, 173);
+    }
+
+</style>
+</head>
+
+<body>
+    <div >Hello, World!</div>
+    <div class="container">Container Content</div>
+    <div>hello world </div>
+    <ul>
+        <li id="1-apple">apple </li>
+        <li id="1-banana-1">banana </li>
+        <li id="1-orange">orange </li>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias animi quos cum eaque nostrum, officia voluptate qui! Quia cumque dolor sed veniam, eaque omnis corporis deserunt asperiores aliquam laudantium aspernatur.</p>
+    </ul>
+    <h3>Fruit List</h3>
+    <button> <a href="https://github.com">Click Me</a></button>
+    
+</body>
+</html>
